@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple E-Commerce</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>My E-Commerce Portal</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#register">Register</a>
+<a href="#login">Login</a>
+<a href="#contact">Contact Us</a>
+<a href="#about">About Us</a>
+</nav>
+</header>
+<section id="home">
+<h2>Welcome to Our Store</h2>
+<p>Shop your favorite products here.</p>
+</section>
+<section id="products">
+<h2>Product Items</h2>
+<div class="product"><h3>Product 1</h3><p>$10</p><button>Add to Cart</button><button>Add to Wishlist</button></div>
+<div class="product"><h3>Product 2</h3><p>$15</p><button>Add to Cart</button><button>Add to Wishlist</button></div>
+</section>
+<section id="register">
+<h2>User Registration</h2>
+<form id="registerForm">
+<input type="text" id="regName" placeholder="Name">
+<input type="email" id="regEmail" placeholder="Email">
+<input type="password" id="regPass" placeholder="Password">
+<button type="submit">Register</button>
+</form>
+<p id="regMsg"></p>
+</section>
+<section id="login">
+<h2>Login</h2>
+<form id="loginForm">
+<input type="email" id="loginEmail" placeholder="Email">
+<input type="password" id="loginPass" placeholder="Password">
+<button type="submit">Login</button>
+</form>
+<p id="loginMsg"></p>
+</section>
+<section id="orders">
+<h2>My Orders</h2>
+<ul><li>No orders yet</li></ul>
+</section>
+<section id="wishlist">
+<h2>Wishlist</h2>
+<ul><li>No wishlist items</li></ul>
+</section>
+<section id="reviews">
+<h2>Comments & Reviews</h2>
+<textarea placeholder="Write your review"></textarea>
+<button>Submit</button>
+</section>
+<section id="customer">
+<h2>Customer Care</h2>
+<p>Email: support@ecommerce.com</p>
+<p>Call: +1 234 567 890</p>
+</section>
+<section id="report">
+<h2>Report Issue</h2>
+<textarea placeholder="Describe issue"></textarea>
+<button>Submit</button>
+</section>
+<section id="contact">
+<h2>Contact Us</h2>
+<p>We'd love to hear from you!</p>
+</section>
+<section id="about">
+<h2>About Us</h2>
+<p>We are a simple e-commerce demo site.</p>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
